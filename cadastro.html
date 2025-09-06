@@ -1,0 +1,47 @@
+<!DOCTYPE html> 
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cadastro de Usuário</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="acessibilidade">
+    <button onclick="alternarContraste()">Contraste</button>
+    <button onclick="alterarFonte(+1)">A+</button>
+    <button onclick="alterarFonte(-1)">A-</button>
+  </div>
+
+  <main class="container">
+    <section class="form-section" id="telaCadastro">
+      <h2>Cadastro</h2>
+      <form id="formCadastro">
+        <input type="text" id="nomeCompleto" placeholder="Nome Completo" required />
+        <input type="text" id="nomeMae" placeholder="Nome da Mãe" required />
+        <input type="date" id="dataNascimento" placeholder="Data de Nascimento" required />
+        <input type="text" id="cpf" placeholder="CPF" required maxlength="11" oninput="somenteNumeros(this)" />
+        <input type="text" id="cep" placeholder="CEP" required maxlength="8" oninput="buscarEndereco()" />
+        <input type="text" id="numero" placeholder="Número" required maxlength="10" oninput="somenteNumeros(this)" />
+        <input type="text" id="endereco" placeholder="Endereço" required readonly />
+        <input type="text" id="bairro" placeholder="Bairro" required readonly />
+        <input type="text" id="estado" placeholder="Estado" required readonly />
+        <input type="email" id="email" placeholder="E-mail" required />
+        <input type="text" id="telefoneCelular" placeholder="Telefone Celular" required maxlength="11" oninput="somenteNumeros(this)" />
+        <input type="text" id="telefoneFixo" placeholder="Telefone Fixo" maxlength="10" oninput="somenteNumeros(this)" />
+        <input type="text" id="loginUsuario" placeholder="Login (6 letras)" required maxlength="6" />
+        <input type="password" id="senha" placeholder="Senha (8 letras)" required maxlength="8" />
+        <input type="password" id="confirmarSenha" placeholder="Confirmar Senha" required maxlength="8" />
+        <div class="botoes">
+          <button type="submit" class="btn">Cadastrar</button>
+          <button type="reset" class="btn limpar">Limpar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <div id="mensagem" class="mensagem"></div>
+
+  <script src="cadastro.js"></script>
+</body>
+</html>

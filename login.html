@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="acessibilidade">
+    <button onclick="alternarContraste()">Contraste</button>
+    <button onclick="alterarFonte(+1)">A+</button>
+    <button onclick="alterarFonte(-1)">A-</button>
+  </div>
+
+  <main class="container">
+    <section class="form-section" id="telaLogin">
+      <h2>Login</h2>
+      <form id="formLogin">
+        <input type="text" id="loginUsuario" placeholder="Login" maxlength="6" required/>
+        <input type="password" id="senhaUsuario" placeholder="Senha" maxlength="8" required/>
+        <span class="erro" id="erroLogin"></span>
+        <div class="botoes">
+          <button type="submit" class="btn">Entrar</button>
+          <button type="reset" class="btn limpar">Limpar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <div id="mensagem" class="mensagem"></div>
+
+  <script src="login.js"></script>
+</body>
+</html>
